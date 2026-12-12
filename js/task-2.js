@@ -1,3 +1,4 @@
+const gallery = document.querySelector('.gallery');
 const images = [
   {
     url: "https://images.pexels.com/photos/140134/pexels-photo-140134.jpeg?dpr=2&h=750&w=1260",
@@ -24,3 +25,10 @@ const images = [
     alt: "Lighthouse Coast Sea",
   }
 ];
+
+const markup = images.map((el, i, arr) => {
+  return `<li><img src="${el.url}" alt="${el.alt}" width="360"/></li>`
+}).join('');
+console.log(markup);
+
+gallery.innerHTML = markup;
