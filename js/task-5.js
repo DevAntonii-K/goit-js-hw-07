@@ -8,6 +8,7 @@ const changeButton = document.querySelector('button.change-color');
 const colorSpan = document.querySelector('span.color');
 
 changeButton.addEventListener('click', () => {
-  document.body.style.backgroundColor = getRandomHexColor();
-  colorSpan.textContent = getRandomHexColor();
+  const generatedColor = getRandomHexColor();
+  document.body.style.backgroundColor = generatedColor;
+  colorSpan.textContent = generatedColor;
 })
